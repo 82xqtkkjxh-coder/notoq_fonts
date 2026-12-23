@@ -1,6 +1,7 @@
 name: notoq_fonts
 description: "A Flutter package for Arabic typography with five Noto Sans Arabic font weights and Arabic-English text analysis."
 version: 0.1.0
+repository: https://github.com/82xqtkkjxh-coder/notoq_fonts
 
 environment:
   sdk: ^3.11.5
