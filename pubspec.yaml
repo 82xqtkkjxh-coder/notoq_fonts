@@ -1,0 +1,31 @@
+name: notoq_fonts
+description: "A Flutter package for Arabic typography with five Noto Sans Arabic font weights and Arabic-English text analysis."
+version: 0.1.0
+
+environment:
+  sdk: ^3.11.5
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  fonts:
+    - family: NotoSansArabic
+      fonts:
+        - asset: lib/fonts/NotoSansArabic-Regular.ttf
+          weight: 400
+        - asset: lib/fonts/NotoSansArabic-Medium.ttf
+          weight: 500
+        - asset: lib/fonts/NotoSansArabic-SemiBold.ttf
+          weight: 600
+        - asset: lib/fonts/NotoSansArabic-Bold.ttf
+          weight: 700
+        - asset: lib/fonts/NotoSansArabic-Black.ttf
+          weight: 900
